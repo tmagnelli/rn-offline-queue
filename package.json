@@ -1,0 +1,17 @@
+{
+  "name": "@tmagnelli/rn-offline-queue",
+  "version": "0.1.0",
+  "description": "A small, storage-agnostic offline operation queue with explicit account scoping and replay for React Native.",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "README.md", "LICENSE", "CHANGELOG.md"],
+  "keywords": ["react-native", "expo", "offline", "outbox", "idempotency", "asyncstorage", "mmkv"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.cjs",
+    "prepack": "npm run build"
+  },
+  "devDependencies": { "typescript": "5.8.3" },
+  "publishConfig": { "access": "public" }
+}
